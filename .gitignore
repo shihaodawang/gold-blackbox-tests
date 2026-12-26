@@ -1,0 +1,24 @@
+# Local environment overrides (never commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# Dependencies and logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Test artifacts and temporary files
+playwright-report/
+test-results/
+coverage/
+tmp/
+*.tmp
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,55 @@
+name: 缺陷报告（Bug Report）
+description: 记录黑盒测试中发现的功能缺陷或异常表现
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 注意：本仓库为**公开仓库**，提交前请确保截图、请求参数与日志中不包含任何真实密码、Token 或敏感数据。
+  - type: input
+    id: case-id
+    attributes:
+      label: 关联用例编号
+      description: 例如 TC-AUTH-001（无对应用例时可填 N/A）
+      placeholder: TC-MOD-001
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: 严重程度
+      options:
+        - P0 - 阻塞核心流程
+        - P1 - 主要功能异常
+        - P2 - 一般缺陷或边界问题
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开测试地址
+        2. 执行某操作
+        3. 观察页面或返回结果
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果
+      description: 请附上脱敏后的现象描述或报错信息
+    validations:
+      required: true
+  - type: input
+    id: report-link
+    attributes:
+      label: 关联测试报告（可选）
+      placeholder: reports/YYYY-MM-DD-scope.md
