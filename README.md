@@ -37,6 +37,6 @@ gold-blackbox-tests/
 
 > 本仓库为 **Public（公开）仓库**，任何内容均对外可见。
 
-- 仅允许在 `.env.example` 中放置本地测试地址（如 `http://localhost:5173`）和脱敏测试账号。
+- 仅允许在 `.env.example` 中放置本地测试地址（如 `http://localhost:5173/login?AppKey=1000019`）和脱敏测试账号。
 - **严禁提交**真实生产域名、内网 IP、数据库信息、Token/JWT、AppKey、真实账号密码或含敏感数据的截图。
 - 报告与 Issue 中的请求/响应示例、截图需提前脱敏。
